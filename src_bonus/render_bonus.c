@@ -6,7 +6,7 @@
 /*   By: dbinti-m <dbinti-m@student.42kl.edu.my>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/29 00:49:21 by dbinti-m          #+#    #+#             */
-/*   Updated: 2025/10/02 00:50:19 by dbinti-m         ###   ########.fr       */
+/*   Updated: 2025/10/16 18:44:39 by dbinti-m         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,7 +51,7 @@ int	render_map_bonus(t_game_bonus *game)
 	void	*img;
 
 	mlx_clear_window(game->mlx, game->win);
-	mlx_put_image_to_window(game->mlx, game->win, game->bg_img, 0, 0);
+	put_image_bonus(game, game->bg_img, 0, 0);
 	y = 0;
 	while (y < game->map_height)
 	{
