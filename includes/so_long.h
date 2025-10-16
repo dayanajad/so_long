@@ -6,7 +6,7 @@
 /*   By: dbinti-m <dbinti-m@student.42kl.edu.my>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/18 00:53:48 by dbinti-m          #+#    #+#             */
-/*   Updated: 2025/10/02 02:52:41 by dbinti-m         ###   ########.fr       */
+/*   Updated: 2025/10/16 10:19:45 by dbinti-m         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -59,7 +59,6 @@ void	*get_texture(t_game *game, char c);
 void	put_image(t_game *game, void *img, int x, int y);
 
 // player_moves.c
-int		handle_keypress(int key_code, t_game *game);
 void	move_player(t_game *game, int dx, int dy);
 
 // key_handler.c

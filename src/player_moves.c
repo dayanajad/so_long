@@ -6,7 +6,7 @@
 /*   By: dbinti-m <dbinti-m@student.42kl.edu.my>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/01 23:51:22 by dbinti-m          #+#    #+#             */
-/*   Updated: 2025/10/01 23:51:29 by dbinti-m         ###   ########.fr       */
+/*   Updated: 2025/10/16 10:18:58 by dbinti-m         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,19 +52,4 @@ void	move_player(t_game *game, int dx, int dy)
 	next_y = game->player_y + dy;
 	if (can_move(game, next_x, next_y))
 		process_move(game, next_x, next_y);
-}
-
-int	handle_keypress(int keycode, t_game *game)
-{
-	if (keycode == 65307)
-		exit_game(game);
-	if (keycode == 119)
-		move_player(game, 0, -1);
-	if (keycode == 115)
-		move_player(game, 0, 1);
-	if (keycode == 97)
-		move_player(game, -1, 0);
-	if (keycode == 100)
-		move_player(game, 1, 0);
-	return (0);
 }
